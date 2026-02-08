@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bf68d0f8-a422-44e3-8f5f-e47aac10ea9c",
+    "createdAt": "2026-02-08T03:18:17.105Z",
+    "patientName": "Test User",
+    "patientPhone": "0991234567",
+    "patientEmail": "test@example.com",
+    "service": "Limpieza Dental",
+    "doctor": "Dr. Carlos Ruiz",
+    "date": "2026-02-07",
+    "time": "08:00",
+    "status": "confirmed"
+  },
+  {
+    "id": "a9837104-7173-46bc-a9cd-cc1e390df431",
+    "createdAt": "2026-02-08T03:30:01.320Z",
+    "patientName": "Test User",
+    "patientPhone": "0991234567",
+    "patientEmail": "test@example.com",
+    "service": "Limpieza Dental",
+    "doctor": "Cualquier Doctor Disponible",
+    "date": "2026-02-07",
+    "time": "08:00",
+    "status": "confirmed"
+  },
+  {
+    "id": "48f29874-8041-426f-ad6f-8ca46d7fc871",
+    "createdAt": "2026-02-08T03:34:17.340Z",
+    "patientName": "jin kun Chen",
+    "patientPhone": "0959970846",
+    "patientEmail": "nechjk2003@hotmail.com",
+    "service": "Limpieza Dental",
+    "doctor": "Dra. María Lopez",
+    "date": "2026-02-07",
+    "time": "11:00",
+    "status": "confirmed"
+  }
+]
